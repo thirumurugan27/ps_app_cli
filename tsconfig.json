@@ -1,0 +1,5 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": ["**/*.ts", "**/*.tsx", "src/screen/course_details/CourseDetails.jsx", "src/screen/course_details/MaterialList.jsx", "src/screen/course_details/SlotBook.jsx", "src/screen/my_courses/MyCourses.jsx", "src/screen/my_courses/CourseCard.jsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
